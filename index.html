@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faizan Zafar | Mr Faizan AI Solutions</title>
+  <meta name="description" content="AI Automation Engineer and n8n Expert. I build AI agents, workflow automations, RAG systems and API integrations for businesses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated 3D network and particle background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="bg-glow bg-glow--violet" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--pink" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo">Mr Faizan <span>AI</span></a>
+      <nav class="nav__links">
+        <a href="#stack">Stack</a>
+        <a href="#intro">Intro</a>
+        <a href="#videos">Videos</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+      </nav>
+      <a href="#contact" class="btn btn--ghost btn--sm">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal">AI Automation Engineer &middot; n8n Expert</p>
+
+          <h1 class="hero__title reveal" style="--d:.1s">
+            Building Intelligent Automation for Modern Businesses.
+          </h1>
+
+          <div class="hero__identity reveal" style="--d:.2s">
+            <strong>Faizan Zafar</strong>
+            <span class="dot"></span>
+            <span class="brand">Mr Faizan AI Solutions</span>
+          </div>
+
+          <p class="hero__role reveal" style="--d:.25s">
+            AI Automation Engineer | n8n Expert | AI Agents &amp; Workflow Automation Developer
+          </p>
+
+          <p class="hero__desc reveal" style="--d:.3s">
+            I build intelligent AI agents and automated workflows that help businesses
+            eliminate repetitive tasks, streamline operations, respond faster to
+            customers, and improve efficiency.
+          </p>
+
+          <div class="hero__ctas reveal" style="--d:.4s">
+            <a href="#intro" class="btn btn--primary" data-magnetic>
+              <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              Watch Introduction
+            </a>
+            <a href="#projects" class="btn btn--ghost" data-magnetic>View My Projects <span class="arrow">&rarr;</span></a>
+            <a href="#contact" class="btn btn--ghost" data-magnetic>Contact Me</a>
+          </div>
+
+          <ul class="hero__tags reveal" style="--d:.5s">
+            <li><span class="check">&#10003;</span> AI Agents</li>
+            <li><span class="check">&#10003;</span> n8n Workflows</li>
+            <li><span class="check">&#10003;</span> RAG Assistants</li>
+          </ul>
+
+          <div class="socials reveal" style="--d:.6s">
+            <span class="socials__label">Follow my work</span>
+            <a href="#" class="social" aria-label="LinkedIn" data-tip="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.63 0-1.88 1.27-1.88 2.6V21h-4z"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="YouTube" data-tip="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15.1V8.9L15.5 12z"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="Instagram" data-tip="Instagram">
+              <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+            </a>
+            <a href="#contact" class="social" aria-label="Email" data-tip="Email">
+              <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal" style="--d:.2s">
+          <div class="photo-card" data-tilt>
+            <img src="images/faizan.jpg" alt="Faizan Zafar, AI Automation Engineer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <div class="photo-card__fallback" style="display:none">Add images/faizan.jpg</div>
+            <div class="photo-card__shine" aria-hidden="true"></div>
+          </div>
+
+          <div class="float-badge float-badge--a" data-tilt data-depth="30">
+            <span class="badge-icon">
+              <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M6 8.5v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <span><strong>n8n Workflows</strong><small>Connected end to end</small></span>
+          </div>
+
+          <div class="float-badge float-badge--b" data-tilt data-depth="25">
+            <span class="badge-icon">
+              <svg viewBox="0 0 24 24"><path d="M9 2v5M15 2v5M7 7h10v4a5 5 0 0 1-10 0V7zM12 16v6"/></svg>
+            </span>
+            <span><strong>API Integrations</strong><small>REST, webhooks, CRM</small></span>
+          </div>
+
+          <div class="float-badge float-badge--c" data-tilt data-depth="28">
+            <span class="badge-icon">
+              <svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <span><strong>RAG Systems</strong><small>Answers from your data</small></span>
+          </div>
+
+          <div class="float-badge float-badge--d" data-tilt data-depth="22">
+            <span class="badge-icon">
+              <svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="10" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg>
+            </span>
+            <span><strong>AI Agents</strong><small>Decide and act on their own</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK MARQUEE -->
+    <section class="stack" id="stack">
+      <p class="stack__label reveal">Automation Stack &amp; Integrations</p>
+      <div class="marquee" aria-label="Technologies and services">
+        <div class="marquee__track" data-marquee>
+          <span>Python</span><span>REST APIs</span><span>Webhooks</span><span>RAG Systems</span>
+          <span>WhatsApp Automation</span><span>Email Automation</span><span>CRM Integrations</span>
+          <span>Google Sheets</span><span>Lead Management</span><span>OpenAI API</span>
+          <span>Pinecone</span><span>Airtable</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO INTRODUCTION -->
+    <section class="section intro" id="intro">
+      <div class="container split">
+        <div class="split__text">
+          <p class="eyebrow reveal">Video Introduction</p>
+          <h2 class="h2 reveal" style="--d:.1s">Meet the Developer Behind the Automation.</h2>
+          <p class="lead reveal" style="--d:.2s">
+            A short, plain-spoken introduction. In the video I explain who I am, what I build,
+            how I work with n8n and AI models, and how a project usually starts.
+          </p>
+          <ul class="checklist reveal" style="--d:.3s">
+            <li>Who I am and what I focus on</li>
+            <li>What I build with n8n and AI models</li>
+            <li>My approach to a business problem</li>
+            <li>How we would work together</li>
+          </ul>
+          <div class="btn-row reveal" style="--d:.4s">
+            <button class="btn btn--primary" data-video="" data-title="Introduction" data-magnetic>
+              <svg class="icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Play the introduction
+            </button>
+            <a href="#videos" class="btn btn--ghost">Full video gallery <span class="arrow">&rarr;</span></a>
+          </div>
+        </div>
+
+        <div class="split__media reveal" style="--d:.2s">
+          <button class="video-tile video-tile--wide" data-video="" data-title="Introduction" aria-label="Play introduction video">
+            <span class="video-tile__bg video-tile__bg--1"></span>
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO GALLERY -->
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Video Gallery</p>
+            <h2 class="h2 h2--sm">Workflow demos and project walkthroughs.</h2>
+            <p class="lead lead--sm">
+              Watch how the builds actually run: lead capture and AI qualification, WhatsApp
+              conversations, email triage, and RAG assistants answering from real documents.
+            </p>
+          </div>
+          <a href="#videos" class="btn btn--ghost btn--sm">All videos <span class="arrow">&rarr;</span></a>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="video-card reveal" data-tilt>
+            <button class="video-card__thumb" data-video="" data-title="Real Estate Lead Automation" aria-label="Play Real Estate Lead Automation">
+              <span class="video-tile__bg video-tile__bg--2"></span>
+              <span class="play-btn play-btn--sm"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="duration">6:45</span>
+            </button>
+            <div class="video-card__body">
+              <span class="pill">Project Walkthrough</span>
+              <h3>Real Estate Lead Automation: Workflow Walkthrough</h3>
+              <p>Following a single property enquiry through capture, AI qualification, CRM update, instant reply, and the scheduled follow-up sequence.</p>
+            </div>
+          </article>
+
+          <article class="video-card reveal" style="--d:.1s" data-tilt>
+            <button class="video-card__thumb" data-video="" data-title="WhatsApp AI Agent Live Demo" aria-label="Play WhatsApp AI Agent demo">
+              <span class="video-tile__bg video-tile__bg--3"></span>
+              <span class="play-btn play-btn--sm"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="duration">4:10</span>
+            </button>
+            <div class="video-card__body">
+              <span class="pill">Workflow Demo</span>
+              <h3>WhatsApp AI Agent: Live Demo</h3>
+              <p>Sending real buyer questions to the WhatsApp agent and watching it answer, qualify, and hand over to a human with a summary.</p>
+            </div>
+          </article>
+
+          <article class="video-card reveal" style="--d:.2s" data-tilt>
+            <button class="video-card__thumb" data-video="" data-title="Building a RAG Assistant in n8n" aria-label="Play RAG assistant tutorial">
+              <span class="video-tile__bg video-tile__bg--4"></span>
+              <span class="play-btn play-btn--sm"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="duration">8:05</span>
+            </button>
+            <div class="video-card__body">
+              <span class="pill">Tutorial</span>
+              <h3>Building a RAG Assistant in n8n</h3>
+              <p>How business documents become a searchable knowledge base, and how the assistant keeps every answer traceable to its source.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head--stack reveal">
+          <p class="eyebrow">Featured Projects</p>
+          <h2 class="h2">Real automation builds, documented step by step.</h2>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="project-card reveal" data-tilt>
+            <span class="project-card__num-bg" aria-hidden="true"></span>
+            <span class="pill">Real Estate</span>
+            <h3>Lead Qualification Engine</h3>
+            <p><strong>What:</strong> An automated system that captures property enquiries and qualifies them with AI.</p>
+            <p><strong>How:</strong> n8n triggers, OpenAI scoring, Google Sheets and CRM sync, and instant replies.</p>
+            <p><strong>Result:</strong> Faster first responses and fewer leads lost in the inbox.</p>
+          </article>
+
+          <article class="project-card reveal" style="--d:.1s" data-tilt>
+            <span class="project-card__num-bg" aria-hidden="true"></span>
+            <span class="pill">Messaging</span>
+            <h3>WhatsApp AI Agent</h3>
+            <p><strong>What:</strong> A WhatsApp assistant that answers customer questions and hands over to people when needed.</p>
+            <p><strong>How:</strong> WhatsApp API webhooks, an LLM agent with memory, and escalation rules.</p>
+            <p><strong>Result:</strong> Customers get answers at any hour and the team handles only the important conversations.</p>
+          </article>
+
+          <article class="project-card reveal" style="--d:.2s" data-tilt>
+            <span class="project-card__num-bg" aria-hidden="true"></span>
+            <span class="pill">Knowledge</span>
+            <h3>Property FAQ RAG Chatbot</h3>
+            <p><strong>What:</strong> A chatbot that answers questions from a company's own documents and listings.</p>
+            <p><strong>How:</strong> Document embeddings in a vector database, retrieval, and source-linked answers.</p>
+            <p><strong>Result:</strong> Consistent answers that point back to the original document.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head section-head--stack reveal">
+          <p class="eyebrow">What I Build</p>
+          <h2 class="h2">Systems that remove the repetitive work.</h2>
+        </div>
+
+        <div class="grid grid--4">
+          <div class="service-card reveal" data-tilt>
+            <span class="service-card__icon"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="10" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg></span>
+            <h3>AI Agents</h3>
+            <p>Agents that read, decide, and act across your tools.</p>
+          </div>
+          <div class="service-card reveal" style="--d:.1s" data-tilt>
+            <span class="service-card__icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M6 8.5v3a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3v-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+            <h3>n8n Workflows</h3>
+            <p>End-to-end automations that run without manual steps.</p>
+          </div>
+          <div class="service-card reveal" style="--d:.2s" data-tilt>
+            <span class="service-card__icon"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+            <h3>RAG Systems</h3>
+            <p>Assistants that answer from your documents, with sources.</p>
+          </div>
+          <div class="service-card reveal" style="--d:.3s" data-tilt>
+            <span class="service-card__icon"><svg viewBox="0 0 24 24"><path d="M9 2v5M15 2v5M7 7h10v4a5 5 0 0 1-10 0V7zM12 16v6"/></svg></span>
+            <h3>API Integrations</h3>
+            <p>CRMs, sheets, email, and messaging connected cleanly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact__box reveal">
+        <p class="eyebrow">Let's talk</p>
+        <h2 class="h2">Have a process that eats up your team's time?</h2>
+        <p class="lead">Book a free 30-minute discovery call. We'll look at your workflow together and identify where automation can help.</p>
+        <div class="btn-row btn-row--center">
+          <a href="mailto:hello@example.com" class="btn btn--primary" data-magnetic>Email Me</a>
+          <a href="#" class="btn btn--ghost" data-magnetic>Book a Call</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>&copy; <span id="year"></span> Faizan Zafar &middot; Mr Faizan AI Solutions</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Video modal -->
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel">
+      <button class="modal__close" data-close aria-label="Close video">&times;</button>
+      <h3 class="modal__title" id="modalTitle"></h3>
+      <div class="modal__frame">
+        <iframe id="modalFrame" src="" title="Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <p class="modal__empty" id="modalEmpty">Add your video link in index.html (data-video attribute) to play this video.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
